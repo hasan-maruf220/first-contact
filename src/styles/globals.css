@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080D1C;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #6C8CFF40;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6C8CFF80;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-fc-bg-secondary/60 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px rgba(108, 140, 255, 0.15), 0 0 60px rgba(108, 140, 255, 0.05);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 20px rgba(85, 214, 162, 0.2), 0 0 60px rgba(85, 214, 162, 0.05);
+  }
+
+  .glow-warning {
+    box-shadow: 0 0 20px rgba(255, 202, 117, 0.2);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-fc-accent to-fc-accent-secondary;
+  }
+
+  .btn-primary {
+    @apply px-8 py-3 bg-fc-accent text-white font-heading font-semibold rounded-xl
+           hover:bg-fc-accent/90 transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-fc-accent focus:ring-offset-2 focus:ring-offset-fc-bg
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2.5 border border-fc-accent/40 text-fc-accent font-heading font-medium rounded-xl
+           hover:bg-fc-accent/10 transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-fc-accent/50 focus:ring-offset-2 focus:ring-offset-fc-bg;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 text-fc-text-secondary font-medium rounded-lg
+           hover:text-fc-text hover:bg-white/5 transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-white/20;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
