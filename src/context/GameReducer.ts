@@ -1,4 +1,4 @@
-import { GameState, GameAction, MissionId } from '../types';
+import { GameState, GameAction } from '../types';
 
 const CURRENT_VERSION = 1;
 

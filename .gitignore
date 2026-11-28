@@ -16,3 +16,7 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Local planning / spec docs
+project.md
+IMPLEMENTATION_PLAN.md

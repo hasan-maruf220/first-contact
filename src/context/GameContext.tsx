@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useReducer, useEffect, useCallback, useRef } from 'react';
 import { GameState, GameAction, MissionId } from '../types';
-import { gameReducer, createInitialState } from './GameReducer';
+import { gameReducer } from './GameReducer';
 import { loadState, saveState } from '../services/storage';
 
 interface GameContextValue {

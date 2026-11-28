@@ -99,7 +99,7 @@ src/
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/hasan-maruf220/first-contact.git
 cd first-contact
 ```
 

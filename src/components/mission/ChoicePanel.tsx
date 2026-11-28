@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Choice, FeedbackContent } from '../../types';
+import { Choice } from '../../types';
 
 interface ChoicePanelProps {
   choices: Choice[];
